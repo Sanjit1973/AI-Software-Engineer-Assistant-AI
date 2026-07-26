@@ -1,5 +1,5 @@
 import { useState } from "react";
-import axios from "axios";
+import api from "../api/axios";
 import { Copy, Download } from "lucide-react";
 
 
@@ -34,15 +34,13 @@ setResult("");
 
 
 
-const res = await axios.post(
+const res = await api.post(
 
 "/ai/sql",
 
 {
-
 prompt,
 database
-
 }
 
 );

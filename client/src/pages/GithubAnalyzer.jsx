@@ -1,5 +1,5 @@
 import { useState } from "react";
-import axios from "axios";
+import api from "../api/axios";
 
 
 const GithubAnalyzer = () => {
@@ -25,7 +25,7 @@ const GithubAnalyzer = () => {
       setResult("");
 
 
-      const res = await axios.post(
+      const res = await api.post(
 
         "/github/analyze",
 

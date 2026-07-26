@@ -1,6 +1,6 @@
 import { auth } from "../firebase";
 import { useState } from "react";
-import axios from "axios";
+import api from "../api/axios";
 
 
 const ResumeAnalyzer = () => {
@@ -45,18 +45,18 @@ userId
 
 
 
-      const res = await axios.post(
-      "/resume/analyze",
+      const res = await api.post(
+"/resume/analyze",
 
-        formData,
+formData,
 
-        {
-          headers:{
-            "Content-Type":"multipart/form-data"
-          }
-        }
+{
+  headers:{
+    "Content-Type":"multipart/form-data"
+  }
+}
 
-      );
+);
 
 
 

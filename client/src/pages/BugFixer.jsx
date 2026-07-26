@@ -28,16 +28,17 @@ const BugFixer = () => {
       setResult("");
 
 
-      const res = await axios.post(
+      
+      const res = await api.post(
 
-        "/ai/bug-fix",
+  "/ai/bug-fix",
 
-        {
-          language,
-          bug
-        }
+  {
+    language,
+    bug
+  }
 
-      );
+);
 
 
       setResult(res.data.reply);

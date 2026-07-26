@@ -1,7 +1,7 @@
 import { Prism as SyntaxHighlighter } from "react-syntax-highlighter";
 import { Copy, Download } from "lucide-react";
 import { useState } from "react";
-import axios from "axios";
+import api from "../api/axios";
 // import { Copy } from "lucide-react";
 
 
@@ -30,7 +30,7 @@ const CodeGenerator = () => {
       setResult("");
 
 
-      const res = await axios.post(
+      const res = await api.post(
 
         "/ai/code",
 

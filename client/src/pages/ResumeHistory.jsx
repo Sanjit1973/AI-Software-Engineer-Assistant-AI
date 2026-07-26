@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
-import axios from "axios";
+import api from "../api/axios";
 
 
 const ResumeHistory = () => {
@@ -20,13 +20,12 @@ const fetchHistory = async()=>{
 try{
 
 
-const res = await axios.get(
+const res = await api.get(
 
 "/resume/history"
 
 );
-
-axios.get(
+api.get(
 `/resume/history?user...`
 )
 
