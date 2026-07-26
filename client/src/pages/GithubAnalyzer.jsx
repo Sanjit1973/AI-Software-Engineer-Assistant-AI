@@ -27,7 +27,7 @@ const GithubAnalyzer = () => {
 
       const res = await axios.post(
 
-        "http://localhost:5000/api/github/analyze",
+        "/github/analyze",
 
         {
           repoUrl

@@ -1,7 +1,7 @@
 import { auth } from "../firebase";
 import { useState, useEffect } from "react";
 import { Send, Bot, User, Trash2, Copy } from "lucide-react";
-import axios from "axios";
+import api from "../api/axios";
 import ReactMarkdown from "react-markdown";
 import { Prism as SyntaxHighlighter } from "react-syntax-highlighter";
 
@@ -26,8 +26,8 @@ const loadChats = async()=>{
 
 try{
 
-const res = await axios.get(
-`http://localhost:5000/api/chat/${userId}`
+const res = await api.get(
+`/chat/${userId}`
 );
 
 
@@ -59,8 +59,8 @@ const newChat = async()=>{
 
 try{
 
-await axios.delete(
-`http://localhost:5000/api/chat/${userId}`
+await api.delete(
+`/chat/${userId}`
 );
 
 
@@ -104,8 +104,8 @@ console.log(error);
     setLoading(true);
 
 
-    const res = await axios.post(
-"http://localhost:5000/api/chat",
+    const res = await api.post(
+"/chat",
 {
  message: message,
  userId:userId

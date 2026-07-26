@@ -36,7 +36,7 @@ setResult("");
 
 const res = await axios.post(
 
-"http://localhost:5000/api/ai/sql",
+"/ai/sql",
 
 {
 

@@ -46,8 +46,7 @@ userId
 
 
       const res = await axios.post(
-
-        "http://localhost:5000/api/resume/analyze",
+      "/resume/analyze",
 
         formData,
 

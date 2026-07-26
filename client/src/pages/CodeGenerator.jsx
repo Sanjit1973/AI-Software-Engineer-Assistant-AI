@@ -32,7 +32,7 @@ const CodeGenerator = () => {
 
       const res = await axios.post(
 
-        "http://localhost:5000/api/ai/code",
+        "/ai/code",
 
         {
           prompt,
