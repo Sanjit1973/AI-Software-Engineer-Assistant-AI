@@ -77,3 +77,33 @@ https://codepilot-ai-backend-nbh1.onrender.com
 ---
 
 # 📂 Project Structure
+```text
+AI-Software-Engineer-Assistant
+
+├── client
+│   ├── src
+│   ├── components
+│   ├── pages
+│   └── api
+│
+└── server
+    ├── controllers
+    ├── routes
+    ├── models
+    └── server.js
+```
+
+
+
+
+## 📸 Screenshots
+
+(Add project screenshots here)
+
+## 👨‍💻 Author
+
+Sanjit Singh
+
+B.Tech Computer Science Engineering
+
+⭐ Built with React, Node.js and AI APIs
